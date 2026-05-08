@@ -2,8 +2,6 @@ import express from "express";
 import cors from "cors";
 import { GeolocationController } from "./geolocation/geolocation.controller.js";
 
-// NÃO MODIFIQUE ESSE ARQUIVO!
-
 const PORT = 8080;
 
 const app = express();

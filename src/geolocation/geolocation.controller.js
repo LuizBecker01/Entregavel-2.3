@@ -1,8 +1,6 @@
 import { Router } from "express";
 import { GeolocationService } from "./geolocation.service.js";
 
-// É PROIBIDO IMPORTAR QUALQUER COISA ADICIONAL AQUI!
-
 export class GeolocationController {
   constructor() {
     this.geolocationService = new GeolocationService();
